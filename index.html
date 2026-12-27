@@ -19,7 +19,8 @@
     background: linear-gradient(rgba(30,18,10,.55), rgba(30,18,10,.55)), url('woodgrain.jpg') repeat;
     background-color: #5a3a26;
     color: var(--ink);
-    overflow: hidden;
+    overflow-x: hidden;
+    overflow-y: auto;
     padding-top: env(safe-area-inset-top, 0px);
     padding-bottom: env(safe-area-inset-bottom, 0px);
   }
@@ -72,7 +73,7 @@
     padding: 7px 14px; border-radius: 20px;
     font-family: inherit; font-size: 14px; cursor: pointer;
   }
-  nav.tabs button.active { background: var(--accent); border-color: var(--accent); }
+  nav.tabs button.active { background: #2a9d8f; border-color: #2a9d8f; font-weight: bold; }
 
   /* Flip book */
   .book {
@@ -138,6 +139,7 @@
   }
   .links a.ig { background: linear-gradient(45deg,#f09433,#dc2743,#bc1888); border-color: transparent; }
   .links a.wa { background: #25d366; border-color: transparent; color: #fff; }
+
 </style>
 </head>
 <body>
@@ -161,10 +163,9 @@
 </div>
 
 <div class="links">
-  <a class="ig" href="https://instagram.com/YOUR_HANDLE" target="_blank" rel="noopener">Instagram</a>
+  <a class="ig" href="https://www.instagram.com/aavirestrocafe" target="_blank" rel="noopener">Instagram</a>
   <a class="wa" href="https://wa.me/910000000000" target="_blank" rel="noopener">Order on WhatsApp</a>
   <a href="https://maps.google.com/?q=HOC+Cafe+Kalyan" target="_blank" rel="noopener">Find us</a>
-  <a href="#" onclick="return false;">Reviews</a>
 </div>
 
 <script>
